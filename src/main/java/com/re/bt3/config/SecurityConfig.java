@@ -20,5 +20,6 @@ public class SecurityConfig {
                                 .requestMatchers("/products").authenticated());
 
 
+        return httpSecurity.build();
     }
 }
